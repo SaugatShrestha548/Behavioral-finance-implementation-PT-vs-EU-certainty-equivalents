@@ -12,9 +12,9 @@ Loss aversion cost : $28.2569 purely from λ = 2.25
 
 ## How To Run 
 you can run this by:
-pip install numpy matplotlib scipy
+pip install numpy matplotlib scipy  
 python PT_vs_EU.py
 
 ## References 
-Behavioral Finance: Psychology, Decision-Making, and Markets-Lucy Ackert and Richard Deaves
+Behavioral Finance: Psychology, Decision-Making, and Markets-Lucy Ackert and Richard Deaves  
 On the Mathematical Representation of Prospect Theory Value Functions-Yuexia Li and Yung Kuan Foo
