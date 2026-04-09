@@ -1,7 +1,14 @@
 """This is a very basic starting code for quant and behavioural finance 
 Here in this code we are going to have value function and its curve and 
 Computing the certainty equivalent for a 50/50 gamble of (+$100, -$80) under EU theory vs Prospect Theory."""
-
+# ── PARAMETERS — tweak these ─────────────────
+g  = 0.88   # diminishing sensitivity (gains)
+l = 0.88   # diminishing sensitivity (losses)
+c = 2.25   # loss aversion coefficient
+R      = 1.0    # EU risk aversion (1 = log utility)
+gain  = +100   # gamble outcome 1
+loss   = -80    # gamble outcome 2
+pr  = 0.5    # probability of gain
 #Defining the VAlue function
 def value(x,g=0.88,c=2.25,l=0.88):
     """This is the value function of prospect theory 
